@@ -52,7 +52,7 @@ export default function ProductDetail({ models, businessInfo }) {
     const displaySizes = product.availableSizes ? product.availableSizes.join(", ") : "Consultar disponibilidad"
 
     const handleWhatsApp = () => {
-        const whatsappNumber = (businessInfo?.whatsapp || businessInfo?.contact?.whatsapp || '5491162287249')?.toString().replace(/\+/g, '').replace(/\s/g, '')
+        const whatsappNumber = (businessInfo?.whatsapp || businessInfo?.contact?.whatsapp || import.meta.env.VITE_DEFAULT_WHATSAPP_NUMBER)?.toString().replace(/\+/g, '').replace(/\s/g, '')
         const businessName = businessInfo?.name || 'Aries Arneses'
 
         const message = `¡Hola ${businessName}!\n\nMe interesa este modelo de tu catálogo:\n📌 *${product.modelName.toUpperCase()}*\n📂 Categoría: ${product.section}\n🧵 Material: ${displayMaterial}\n📏 Talles: ${displaySizes}\n💰 Precio: $${product.price?.toLocaleString('es-AR')}\n\n¿Me podrían asesorar de forma personalizada?`
