@@ -8,7 +8,7 @@ export default function HeroSlider({ businessInfo }) {
     const [slides, setSlides] = useState([])
     const slug = businessInfo?.slug || ''
     const businessName = businessInfo?.name || 'Aries Arneses'
-    const whatsappNumber = businessInfo?.contact?.whatsapp?.replace(/\+/g, '').replace(/\s/g, '') || '5491162287249'
+    const whatsappNumber = businessInfo?.contact?.whatsapp?.replace(/\+/g, '').replace(/\s/g, '') || import.meta.env.VITE_DEFAULT_WHATSAPP_NUMBER;
     const instagramUser = businessInfo?.contact?.instagram?.replace('@', '') || 'aries.arneses'
 
     const WHATSAPP_URL = `https://wa.me/${whatsappNumber}?text=Hola%20${encodeURIComponent(businessName)}%2C%20quiero%20consultar%20sobre%20un%20pedido`
