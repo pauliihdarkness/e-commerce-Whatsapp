@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Preview Responsivo - Aries Catálogo</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+            background: #f5f5f5;
+            padding: 20px;
+        }
+
+        .header {
+            text-align: center;
+            margin-bottom: 30px;
+            color: #2c3e50;
+        }
+
+        .header h1 {
+            font-size: 2.5rem;
+            margin-bottom: 10px;
+        }
+
+        .header p {
+            font-size: 1.1rem;
+            color: #7f8c8d;
+        }
+
+        .devices-container {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(450px, 1fr));
+            gap: 30px;
+            max-width: 2400px;
+            margin: 0 auto;
+        }
+
+        .device {
+            background: white;
+            border-radius: 15px;
+            box-shadow: 0 10px 40px rgba(0, 0, 0, 0.15);
+            overflow: hidden;
+            display: flex;
+            flex-direction: column;
+        }
+
+        .device-header {
+            background: linear-gradient(135deg, #e74c3c, #c0392b);
+            color: white;
+            padding: 15px 20px;
+            font-weight: 600;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .device-name {
+            font-size: 1.1rem;
+        }
+
+        .device-size {
+            font-size: 0.85rem;
+            opacity: 0.9;
+        }
+
+        .device-content {
+            flex: 1;
+            background: white;
+            display: flex;
+            flex-direction: column;
+        }
+
+        .iframe-container {
+            flex: 1;
+            position: relative;
+            overflow: hidden;
+            height: 600px;
+        }
+
+        .iframe-container iframe {
+            width: 100%;
+            height: 100%;
+            border: none;
+        }
+
+        .page-selector {
+            padding: 15px;
+            border-top: 1px solid #ecf0f1;
+            background: #f9f9f9;
+            display: flex;
+            flex-wrap: wrap;
+            gap: 8px;
+        }
+
+        .page-button {
+            padding: 8px 16px;
+            border: 2px solid #bdc3c7;
+            background: white;
+            border-radius: 6px;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            font-size: 0.9rem;
+            font-weight: 500;
+            color: #2c3e50;
+        }
+
+        .page-button:hover {
+            border-color: #e74c3c;
+            color: #e74c3c;
+        }
+
+        .page-button.active {
+            background: #e74c3c;
+            color: white;
+            border-color: #e74c3c;
+        }
+
+        .instructions {
+            background: #ecf7ff;
+            border-left: 4px solid #3498db;
+            padding: 20px;
+            border-radius: 8px;
+            margin-bottom: 30px;
+            max-width: 800px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        .instructions h3 {
+            color: #2980b9;
+            margin-bottom: 10px;
+        }
+
+        .instructions ul {
+            list-style: none;
+            color: #34495e;
+        }
+
+        .instructions li {
+            padding: 5px 0;
+        }
+
+        .instructions li:before {
+            content: "✓ ";
+            color: #27ae60;
+            font-weight: bold;
+            margin-right: 8px;
+        }
+
+        @media (max-width: 1200px) {
+            .devices-container {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        .footer {
+            text-align: center;
+            margin-top: 40px;
+            padding-top: 20px;
+            border-top: 1px solid #ecf0f1;
+            color: #7f8c8d;
+            font-size: 0.9rem;
+        }
+    </style>
+</head>
+<body>
+    <div class="header">
+        <h1>🎨 Preview Responsivo</h1>
+        <p>Aries Catálogo - Visualización en diferentes dispositivos</p>
+    </div>
+
+    <div class="instructions">
+        <h3>📋 Instrucciones:</h3>
+        <ul>
+            <li>Selecciona las páginas con los botones de abajo</li>
+            <li>Observa cómo se adapta el diseño en mobile, tablet y desktop</li>
+            <li>Usa Print Screen (PrtScn) o abre las DevTools (F12) → Toggle Device Toolbar para capturar</li>
+        </ul>
+    </div>
+
+    <div class="devices-container">
+        <!-- Mobile -->
+        <div class="device">
+            <div class="device-header">
+                <span class="device-name">📱 Mobile</span>
+                <span class="device-size">375 × 812</span>
+            </div>
+            <div class="device-content">
+                <div class="iframe-container">
+                    <iframe id="mobile-iframe" src="https://demo-low-ecommerce.netlify.app/" loading="lazy"></iframe>
+                </div>
+                <div class="page-selector">
+                    <button class="page-button active" onclick="navigateTo('#mobile-iframe', '/')">Home</button>
+                    <button class="page-button" onclick="navigateTo('#mobile-iframe', '/productos')">Productos</button>
+                    <button class="page-button" onclick="navigateTo('#mobile-iframe', '/modelo/arneses-de-pecho-modelo-1')">Detalle</button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Tablet -->
+        <div class="device">
+            <div class="device-header">
+                <span class="device-name">📱 Tablet</span>
+                <span class="device-size">768 × 1024</span>
+            </div>
+            <div class="device-content">
+                <div class="iframe-container">
+                    <iframe id="tablet-iframe" src="https://demo-low-ecommerce.netlify.app/" loading="lazy"></iframe>
+                </div>
+                <div class="page-selector">
+                    <button class="page-button active" onclick="navigateTo('#tablet-iframe', '/')">Home</button>
+                    <button class="page-button" onclick="navigateTo('#tablet-iframe', '/productos')">Productos</button>
+                    <button class="page-button" onclick="navigateTo('#tablet-iframe', '/modelo/arneses-de-pecho-modelo-1')">Detalle</button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Desktop -->
+        <div class="device">
+            <div class="device-header">
+                <span class="device-name">💻 Desktop</span>
+                <span class="device-size">1920 × 1080</span>
+            </div>
+            <div class="device-content">
+                <div class="iframe-container">
+                    <iframe id="desktop-iframe" src="https://demo-low-ecommerce.netlify.app/" loading="lazy"></iframe>
+                </div>
+                <div class="page-selector">
+                    <button class="page-button active" onclick="navigateTo('#desktop-iframe', '/')">Home</button>
+                    <button class="page-button" onclick="navigateTo('#desktop-iframe', '/productos')">Productos</button>
+                    <button class="page-button" onclick="navigateTo('#desktop-iframe', '/modelo/arneses-de-pecho-modelo-1')">Detalle</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="footer">
+        <p>💡 Para mejores capturas, abre cada iframe en una pestaña separada con F12 y usa el Toggle Device Toolbar</p>
+    </div>
+
+    <script>
+        function navigateTo(iframeSelector, path) {
+            const iframe = document.querySelector(iframeSelector);
+            iframe.src = `https://demo-low-ecommerce.netlify.app${path}`;
+            
+            // Actualizar botones activos
+            const parentDevice = iframe.closest('.device');
+            parentDevice.querySelectorAll('.page-button').forEach(btn => {
+                btn.classList.remove('active');
+            });
+            event.target.classList.add('active');
+        }
+
+        // Esperar a que el servidor esté listo
+        window.addEventListener('load', () => {
+            console.log('✓ Preview responsivo cargado');
+            console.log('Asegurate de que el servidor esté corriendo en https://demo-low-ecommerce.netlify.app');
+        });
+    </script>
+</body>
+</html>

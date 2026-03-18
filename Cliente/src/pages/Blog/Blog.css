@@ -1,0 +1,212 @@
+.blog-page {
+    animation: fadeIn 0.8s ease-out;
+    min-height: 100vh;
+}
+
+.blog-hero {
+    height: 300px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 0 1.5rem;
+    position: relative;
+    overflow: hidden;
+}
+
+.blog-content {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 2rem 2rem 6rem;
+}
+
+.size-guide-container {
+    background: var(--bg-sidebar);
+    backdrop-filter: blur(20px);
+    padding: 4rem 3rem;
+    border-radius: 28px;
+    border: 1px solid var(--glass-border);
+    box-shadow: var(--shadow-md);
+}
+
+.table-wrapper {
+    margin-top: 3rem;
+    overflow-x: auto;
+    border-radius: 16px;
+    border: 1px solid var(--glass-border);
+}
+
+.size-table {
+    width: 100%;
+    border-collapse: collapse;
+    background: rgba(0, 0, 0, 0.2);
+    color: var(--text);
+    font-size: 1rem;
+    text-align: center;
+}
+
+.size-table th {
+    background: rgba(158, 0, 0, 0.1);
+    color: var(--accent);
+    padding: 20px;
+    font-weight: 800;
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+    border-bottom: 2px solid var(--primary);
+    white-space: nowrap;
+}
+
+.size-table td {
+    padding: 16px;
+    border-bottom: 1px solid var(--glass-border);
+    transition: background 0.3s;
+}
+
+.size-table tr:hover td {
+    background: rgba(255, 255, 255, 0.03);
+}
+
+.talle-cell {
+    font-weight: 900;
+    color: var(--primary-light);
+    font-size: 1.2rem;
+}
+
+.size-note {
+    margin-top: 3rem;
+    padding: 2rem;
+    background: rgba(158, 0, 0, 0.05);
+    border-radius: 16px;
+    border-left: 4px solid var(--primary);
+}
+
+.size-note p {
+    margin: 0;
+    line-height: 1.8;
+    color: var(--text-secondary);
+    font-size: 1.1rem;
+}
+
+.size-note strong {
+    color: var(--primary-light);
+    letter-spacing: 0.1em;
+}
+
+.size-note a {
+    color: var(--accent);
+    text-decoration: none;
+    font-weight: 700;
+    transition: opacity 0.3s;
+}
+
+.size-note a:hover {
+    opacity: 0.7;
+}
+
+@media (max-width: 900px) {
+    .size-guide-container {
+        padding: 3rem 1.5rem;
+    }
+
+    .table-wrapper {
+        border: none;
+        background: transparent;
+    }
+
+    .size-table,
+    .size-table thead,
+    .size-table tbody,
+    .size-table th,
+    .size-table td,
+    .size-table tr {
+        display: block;
+    }
+
+    .size-table thead {
+        display: none;
+        /* Hide headers on mobile */
+    }
+
+    .size-table tr {
+        background: var(--bg-sidebar);
+        margin-bottom: 1.5rem;
+        border-radius: 20px;
+        border: 1px solid var(--glass-border);
+        padding: 1rem;
+        box-shadow: var(--shadow-sm);
+        transition: transform 0.3s, border-color 0.3s;
+    }
+
+    .size-table tr:hover {
+        transform: translateY(-5px);
+        border-color: var(--primary);
+    }
+
+    .size-table td {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        text-align: right;
+        padding: 12px 10px;
+        border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+    }
+
+    .size-table td:last-child {
+        border-bottom: none;
+    }
+
+    .size-table td::before {
+        content: attr(data-label);
+        font-weight: 800;
+        text-transform: uppercase;
+        font-size: 0.75rem;
+        letter-spacing: 0.1em;
+        color: var(--accent);
+        text-align: left;
+    }
+
+    .talle-cell {
+        background: rgba(158, 0, 0, 0.1);
+        border-radius: 12px;
+        margin-bottom: 0.5rem;
+        color: white !important;
+    }
+
+    .talle-cell::before {
+        color: white !important;
+        opacity: 0.8;
+    }
+
+    .size-note {
+        padding: 1.5rem;
+        margin-top: 2rem;
+    }
+
+    .size-note p {
+        font-size: 0.95rem;
+    }
+}
+
+@media (max-width: 480px) {
+    .blog-hero {
+        height: 200px;
+    }
+
+    .blog-hero .title {
+        font-size: 2.5rem !important;
+    }
+
+    .size-guide-container {
+        padding: 2rem 1rem;
+        border-radius: 24px;
+    }
+
+    .size-table tr {
+        padding: 0.8rem;
+    }
+
+    .size-table td {
+        font-size: 0.85rem;
+    }
+}

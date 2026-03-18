@@ -1,0 +1,61 @@
+{
+  "ARNESES DE PECHO": {
+    "Modelo 1": {
+      "_images": [
+        "Arnes 1 f1.png",
+        "Arnes 1 f2.png"
+      ]
+    },
+    "Modelo 2": {
+      "_images": [
+        "Arnes 2 f1.png",
+        "Arnes 2 f2.png"
+      ]
+    },
+    "Modelo 3": {
+      "_images": [
+        "Arnes 3 f1.png",
+        "Arnes 3 f2.png"
+      ]
+    }
+  },
+  "ARNESES DE PIERNAS": {
+    "Modelo 1": {
+      "_images": [
+        "Arnes 1 f1.png",
+        "Arnes 1 f2.png"
+      ]
+    },
+    "Modelo 2": {
+      "_images": [
+        "Arnes 2 f1.png"
+      ]
+    },
+    "Modelo 3": {
+      "_images": [
+        "Arnes 3 f1.png",
+        "Arnes 3 f2.png"
+      ]
+    }
+  },
+  "CHOKERS": {
+    "Modelo 1": {
+      "_images": [
+        "Choker 1 f1.webp"
+      ]
+    },
+    "Modelo 2": {
+      "_images": [
+        "Choker 2 f1.webp"
+      ]
+    }
+  },
+  "LIGAS": {
+    "Modelo 1": {
+      "_images": [
+        "Ligas 1 f1.webp",
+        "Ligas 1 f2.webp"
+      ]
+    }
+  }
+}

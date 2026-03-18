@@ -1,0 +1,46 @@
+.product-detail-page{ padding:2rem; font-family: 'Inter', sans-serif; color:#fff }
+.detail-container{ display:flex; gap:2rem; align-items:stretch; max-width:1100px; margin:0 auto }
+
+.detail-gallery{ flex:1; display:flex; align-items:center; justify-content:center }
+.gallery-card{ background:#ffffff; padding:2.25rem; border-radius:18px; box-shadow:0 10px 30px rgba(0,0,0,0.25); display:flex; flex-direction:column; align-items:center }
+.detail-main-image{ width:320px; height:320px; object-fit:contain; border-radius:6px; background:#fff }
+
+.detail-thumbnails{ display:flex; gap:0.75rem; margin-top:1rem }
+.detail-thumbnail{ width:64px; height:64px; object-fit:cover; border-radius:8px; cursor:pointer; padding:4px; background:#fff; border:2px solid transparent }
+.detail-thumbnail.active{ border-color:#b91c1c; box-shadow:0 4px 10px rgba(185,28,28,0.15) }
+
+.detail-info{ flex:1; background:linear-gradient(180deg,#0b0b0b 0%, #0f0f0f 100%); padding:2.25rem; border-radius:18px; display:flex; flex-direction:column; justify-content:flex-start }
+.detail-collection{ color:#f7df5a; font-size:0.8rem; letter-spacing:1px; margin-bottom:0.5rem }
+.made-badge{ background:#ffd166; color:#1a1a1a; padding:0.25rem 0.5rem; border-radius:6px; font-size:0.75rem; margin-left:0.75rem }
+.detail-title{ font-size:1.4rem; margin:0 0 0.5rem 0; color:#fff }
+.detail-divider{ width:44px; height:4px; background:#b91c1c; margin:0 0 1rem 0 }
+
+.detail-specs{ display:flex; flex-direction:column; gap:0.5rem; margin-bottom:1rem }
+.spec-item{ display:flex; gap:0.5rem }
+.spec-label{ color:#9aa0a6; font-size:0.75rem; width:160px }
+.spec-value{ color:#e6e6e6; font-size:0.9rem }
+
+.detail-description{ color:#cfcfcf; margin:1rem 0 }
+
+.detail-price-section{ margin-top:auto; display:flex; align-items:center; gap:1rem }
+.price-label{ color:#f7df5a; font-weight:700 }
+.price-value{ color:#fff; font-size:1.2rem; font-weight:800 }
+
+.btn-edit{ background:#b91c1c; color:white; border:none; padding:0.75rem 1rem; border-radius:28px; cursor:pointer }
+.btn-back{ background:transparent; color:#fff; border:1px solid rgba(255,255,255,0.12); padding:0.6rem 0.8rem; border-radius:8px; cursor:pointer }
+
+@media (max-width:900px){
+  .detail-container{ flex-direction:column }
+  .detail-main-image{ width:260px; height:260px }
+}
+
+@media (max-width:1024px){
+  .detail-main-image{ width:280px; height:280px }
+  .detail-gallery{ margin-bottom:1.5rem }
+}
+
+@media (max-width:600px){
+  .detail-main-image{ width:200px; height:200px }
+  .detail-info{ padding:1.5rem }
+  .detail-price-section{ flex-direction:column; align-items:flex-start; gap:0.5rem }
+}

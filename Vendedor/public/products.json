@@ -1,0 +1,216 @@
+{
+    "status": "success",
+    "data": {
+        "products": [
+            {
+                "id": 1,
+                "slug": "modelo-1",
+                "name": "Modelo 1",
+                "category": "ARNESES",
+                "subCategory": "Top",
+                "material": "Ecocuero",
+                "price": 11000,
+                "currency": "ARS",
+                "images": [
+                    "/images/ARNESES DE PECHO/Modelo 1/Arnes 1 f1.png",
+                    "/images/ARNESES DE PECHO/Modelo 1/Arnes 1 f2.png"
+                ],
+                "description": "Arnes de pecho Modelo 1 - Diseño elegante y cómodo",
+                "inStock": true,
+                "availableSizes": [
+                    "Confección a medida"
+                ],
+                "featured": true
+            },
+            {
+                "id": 2,
+                "slug": "modelo-2",
+                "name": "Modelo 2",
+                "category": "ARNESES",
+                "subCategory": "Top",
+                "material": "Ecocuero",
+                "price": 12000,
+                "currency": "ARS",
+                "images": [
+                    "/images/ARNESES DE PECHO/Modelo 2/Arnes 2 f1.png",
+                    "/images/ARNESES DE PECHO/Modelo 2/Arnes 2 f2.png"
+                ],
+                "description": "Arnes de pecho Modelo 2 - Diseño elegante y cómodo",
+                "inStock": true,
+                "availableSizes": [
+                    "Confección a medida"
+                ],
+                "featured": true
+            },
+            {
+                "id": 3,
+                "slug": "modelo-3",
+                "name": "Modelo 3",
+                "category": "ARNESES",
+                "subCategory": "Top",
+                "material": "Ecocuero",
+                "price": 13000,
+                "currency": "ARS",
+                "images": [
+                    "/images/ARNESES DE PECHO/Modelo 3/Arnes 3 f1.png",
+                    "/images/ARNESES DE PECHO/Modelo 3/Arnes 3 f2.png"
+                ],
+                "description": "Arnes de pecho Modelo 3 - Diseño elegante y cómodo",
+                "inStock": true,
+                "availableSizes": [
+                    "S",
+                    "M",
+                    "L",
+                    "XL",
+                    "Confección a medida"
+                ],
+                "featured": false
+            },
+            {
+                "id": 4,
+                "slug": "modelo-4",
+                "name": "Modelo 1",
+                "category": "ARNESES",
+                "subCategory": "Bottom",
+                "material": "Ecocuero con elástico",
+                "price": 9500,
+                "currency": "ARS",
+                "images": [
+                    "/images/ARNESES DE PIERNAS/Modelo 1/Arnes 1 f1.png",
+                    "/images/ARNESES DE PIERNAS/Modelo 1/Arnes 1 f2.png"
+                ],
+                "description": "Arnes de piernas Modelo 1 - Comodidad y estilo",
+                "inStock": true,
+                "availableSizes": [
+                    "Confección a medida"
+                ],
+                "featured": false
+            },
+            {
+                "id": 5,
+                "slug": "modelo-5",
+                "name": "Modelo 2",
+                "category": "ARNESES",
+                "subCategory": "Bottom",
+                "material": "Ecocuero con elástico",
+                "price": 10500,
+                "currency": "ARS",
+                "images": [
+                    "/images/ARNESES DE PIERNAS/Modelo 2/Arnes 2 f1.png"
+                ],
+                "description": "Arnes de piernas Modelo 2 - Comodidad y estilo",
+                "inStock": true,
+                "availableSizes": [
+                    "M",
+                    "L",
+                    "XL",
+                    "Confección a medida"
+                ],
+                "featured": false
+            },
+            {
+                "id": 6,
+                "slug": "modelo-6",
+                "name": "Modelo 3",
+                "category": "ARNESES",
+                "subCategory": "Bottom",
+                "material": "Ecocuero con elástico",
+                "price": 11500,
+                "currency": "ARS",
+                "images": [
+                    "/images/ARNESES DE PIERNAS/Modelo 3/Arnes 3 f1.png",
+                    "/images/ARNESES DE PIERNAS/Modelo 3/Arnes 3 f2.png"
+                ],
+                "description": "Arnes de piernas Modelo 3 - Comodidad y estilo",
+                "inStock": true,
+                "availableSizes": [
+                    "S",
+                    "M",
+                    "L",
+                    "XL",
+                    "Confección a medida"
+                ],
+                "featured": true
+            },
+            {
+                "id": 7,
+                "slug": "modelo-7",
+                "name": "Modelo 1",
+                "category": "CHOKERS",
+                "material": "Terciopelo",
+                "price": 4500,
+                "currency": "ARS",
+                "images": [
+                    "/images/CHOKERS/Modelo 1/Choker 1 f1.webp"
+                ],
+                "description": "Choker Modelo 1 - Accesorio elegante",
+                "inStock": true,
+                "availableSizes": [
+                    "Confección a medida"
+                ],
+                "featured": false
+            },
+            {
+                "id": 8,
+                "slug": "modelo-8",
+                "name": "Modelo 2",
+                "category": "CHOKERS",
+                "material": "Cordón ajustable",
+                "price": 5000,
+                "currency": "ARS",
+                "images": [
+                    "/images/CHOKERS/Modelo 2/Choker 2 f1.webp"
+                ],
+                "description": "Choker Modelo 2 - Accesorio elegante",
+                "inStock": true,
+                "availableSizes": [
+                    "Confección a medida"
+                ],
+                "featured": false
+            },
+            {
+                "id": 9,
+                "slug": "modelo-9",
+                "name": "Modelo 1",
+                "category": "LIGAS",
+                "material": "Elástico con detalles de encaje",
+                "price": 3500,
+                "currency": "ARS",
+                "images": [
+                    "/images/LIGAS/Modelo 1/Ligas 1 f1.webp",
+                    "/images/LIGAS/Modelo 1/Ligas 1 f2.webp"
+                ],
+                "description": "Ligas Modelo 1 - Complemento perfecto",
+                "inStock": true,
+                "availableSizes": [
+                    "Confección a medida"
+                ],
+                "featured": false
+            }
+        ],
+        "categories": [
+            {
+                "id": 1,
+                "name": "ARNESES",
+                "slug": "arneses",
+                "count": 6,
+                "subCategories": [
+                    "Top",
+                    "Bottom"
+                ]
+            },
+            {
+                "id": 3,
+                "name": "CHOKERS",
+                "slug": "chokers",
+                "count": 2
+            },
+            {
+                "id": 4,
+                "name": "LIGAS",
+                "slug": "ligas",
+                "count": 1
+            }
+        ]
+    }
+}

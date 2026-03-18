@@ -1,0 +1,19 @@
+{
+  "ARNESES DE PECHO": {
+    "Modelo 1": 11000,
+    "Modelo 2": 12000,
+    "Modelo 3": 13000
+  },
+  "ARNESES DE PIERNAS": {
+    "Modelo 1": 9500,
+    "Modelo 2": 10500,
+    "Modelo 3": 11500
+  },
+  "CHOKERS": {
+    "Modelo 1": 4500,
+    "Modelo 2": 5000
+  },
+  "LIGAS": {
+    "Modelo 1": 3500
+  }
+}
